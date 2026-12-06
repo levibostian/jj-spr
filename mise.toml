@@ -1,6 +1,6 @@
 [tools]
 go = "1.27.4"
-goreleaser = "2.20.4"
+goreleaser = "2.20.5"
 packslip = "1.11.6"
 
 [tasks.format]
