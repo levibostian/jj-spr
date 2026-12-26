@@ -1,7 +1,7 @@
 [tools]
 go = "1.27.5"
 goreleaser = "2.20.7"
-packslip = "1.12.1"
+packslip = "1.13.0"
 
 [tasks.format]
 description = "Format the whole Go module"
